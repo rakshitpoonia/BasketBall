@@ -11,9 +11,10 @@ class Basket{
     }
     display(){
         imageMode(CENTER);
-        image(this.image,displayWidth-900,displayHeight-590,280,300);
+        var scaleFactor = (typeof uiScale !== 'undefined') ? uiScale : 1;
+        image(this.image, width - 900*scaleFactor, height - 590*scaleFactor, 280*scaleFactor, 300*scaleFactor);
         //image for stand
         imageMode(CENTER);
-        image(stand,displayWidth-1139,displayHeight-550,600,700);
+        image(stand, width - 1139*scaleFactor, height - 550*scaleFactor, 600*scaleFactor, 700*scaleFactor);
         }
 }
