@@ -46,7 +46,7 @@ To run the game locally, simply follow these steps:
 ---
 ## Live Demo
 
-* [**Link to Live Demo**]
+* [**Link to Live Demo**] : https://rakshitpoonia.github.io/BasketBall/
 
 
 ---
